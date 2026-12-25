@@ -51,6 +51,22 @@ Getting the timing right and adjusting the sensitivity of the light sensor were 
 
 ![Outdoor testing](images/outdoor-testing.png)
 
+### Test results
+
+I tested the system at 12 PM, 5 PM and 9 PM to see how changes in ambient light affected the receiver.
+
+| Distance | 12 PM | 5 PM | 9 PM |
+| --- | --- | --- | --- |
+| 0.5 m | Successful | Successful | Successful |
+| 1 m | Successful | Successful | Successful |
+| 2 m | Successful | Successful | Successful |
+| 3 m | Successful after adjustment | Successful | Successful |
+| 3.5 m | Successful after adjustment | Successful | Successful |
+
+During the midday test, sunlight affected the light sensor at longer distances. I adjusted the sensor sensitivity, and the receiver was able to decode the signals correctly.
+
+I did not need to make this adjustment during the evening and nighttime tests.
+
 ## Next step
 
 The main limitation of this system is its transmission speed. I'm now working on another version using a Raspberry Pi and an Arduino.
