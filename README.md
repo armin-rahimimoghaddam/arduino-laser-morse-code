@@ -2,6 +2,8 @@
 
 I built this system for my bachelor's final project at the University of Guilan. I wanted to see how I could use a laser to send text from one Arduino to another.
 
+![Project overview](images/system-overview.png)
+
 ## How it works
 
 I used two Arduino Uno boards, one for sending data and the other for receiving it.
@@ -20,6 +22,20 @@ On the receiver side, an LDR detects the laser pulses. Based on their duration, 
 - Buzzer
 - Resistors
 
+## Hardware setup
+
+### Transmitter
+
+![Transmitter](images/transmitter.png)
+
+### Receiver
+
+![Receiver](images/receiver.png)
+
+### Wiring diagram
+
+![Wiring diagram](images/wiring-diagram.png)
+
 ## Code
 
 I wrote both programs in C/C++ using the Arduino IDE.
@@ -32,6 +48,8 @@ I wrote both programs in C/C++ using the Arduino IDE.
 I tested the system outdoors at 0.5, 1, 2, 3 and 3.5 meters. I repeated the tests at three different times of day because I wanted to see how sunlight affected the receiver.
 
 Getting the timing right and adjusting the sensitivity of the light sensor were two of the main challenges I faced during this project.
+
+![Outdoor testing](images/outdoor-testing.png)
 
 ## Next step
 
